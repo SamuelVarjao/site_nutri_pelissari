@@ -1,0 +1,10 @@
+/* Nutri Pelissari — webfonts
+   NOTE: The brand has no defined typefaces yet. These are Google Fonts substitutions
+   chosen to match the logo's warm, organic, hand-lettered character:
+   - Spectral  : elegant humanist serif for display/headings (premium, clinical warmth)
+   - Mulish    : clean rounded humanist sans for body & UI
+   - Caveat    : handwritten accent that echoes the logo's lettering
+   Loaded from the Google Fonts CDN. Replace with self-hosted files if the clinic
+   adopts licensed brand fonts. */
+
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Caveat:wght@500;600;700&display=swap');

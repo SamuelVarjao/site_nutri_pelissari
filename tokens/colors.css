@@ -1,0 +1,79 @@
+/* Nutri Pelissari — color tokens
+   Brand palette sampled from the logo: leaf green + apple red on warm white. */
+:root {
+  /* ---- Brand green (primary) ---- */
+  --green-50:  #EFF7EF;
+  --green-100: #DAEEDB;
+  --green-200: #B7DEB9;
+  --green-300: #8ECB91;
+  --green-400: #64B568;
+  --green-500: #4EA352; /* brand green (logo) */
+  --green-600: #3E8A44;
+  --green-700: #2F6C36;
+  --green-800: #23512A; /* forest — headings on light */
+  --green-900: #16341C;
+
+  /* ---- Brand red (apple / accent) ---- */
+  --red-50:  #FBEBEC;
+  --red-100: #F6D2D4;
+  --red-200: #ECA4A8;
+  --red-300: #DE6E74;
+  --red-400: #C63C44;
+  --red-500: #B02128;
+  --red-600: #9C131B; /* apple red (logo) */
+  --red-700: #7C0F16;
+  --red-800: #5C0B10;
+
+  /* ---- Warm neutrals (green-tinted greys) ---- */
+  --white:     #FFFFFF;
+  --cream:     #FBFAF4; /* app background */
+  --neutral-50:  #F5F4EC;
+  --neutral-100: #ECEADF;
+  --neutral-200: #DBD8C9;
+  --neutral-300: #C2BEAC;
+  --neutral-400: #9C9887;
+  --neutral-500: #77746A;
+  --neutral-600: #575550;
+  --neutral-700: #3E3D39;
+  --neutral-800: #2A2A27;
+  --neutral-900: #1B1E1A;
+
+  /* ---- Accent (supporting warm amber for warnings / highlights) ---- */
+  --amber-100: #FBEFD3;
+  --amber-500: #C98A1E;
+  --amber-700: #8A5C10;
+
+  /* ---- Semantic aliases ---- */
+  --brand:            var(--green-500);
+  --brand-strong:     var(--green-700);
+  --brand-deep:       var(--green-800);
+  --accent:           var(--red-600);
+  --accent-strong:    var(--red-700);
+
+  --bg:               var(--cream);
+  --bg-elevated:      var(--white);
+  --surface:          var(--white);
+  --surface-sunken:   var(--neutral-50);
+  --surface-brand:    var(--green-50);
+  --surface-accent:   var(--red-50);
+
+  --text-strong:      var(--green-900);
+  --text-body:        var(--neutral-800);
+  --text-muted:       var(--neutral-500);
+  --text-subtle:      var(--neutral-400);
+  --text-on-brand:    var(--white);
+  --text-on-accent:   var(--white);
+  --text-brand:       var(--green-700);
+
+  --border:           var(--neutral-200);
+  --border-strong:    var(--neutral-300);
+  --border-brand:     var(--green-200);
+  --ring:             color-mix(in oklch, var(--green-500) 45%, transparent);
+
+  --success:          var(--green-600);
+  --success-surface:  var(--green-50);
+  --danger:           var(--red-600);
+  --danger-surface:   var(--red-50);
+  --warning:          var(--amber-500);
+  --warning-surface:  var(--amber-100);
+}
